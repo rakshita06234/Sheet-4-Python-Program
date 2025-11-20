@@ -1,0 +1,5 @@
+n=int(input())
+b=list(map(int, input("enter the sales counts: ").split()))
+max=max(b)
+min=min(b)
+print(max, min)
